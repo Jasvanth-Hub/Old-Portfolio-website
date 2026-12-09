@@ -1,87 +1,139 @@
-# Jasvanth's Portfolio Website
 
-Welcome to my portfolio website! This project showcases my skills, projects, and contact information. It is built using React.js and demonstrates my proficiency in various web technologies.
+# Personal Portfolio Website
 
-**[View the Portfolio Website](https://jasvanth-hub.github.io/Portfolio-website/)**
+A responsive personal portfolio website showcasing my introduction, technical skills, projects, and contact information. Built using HTML, CSS, and JavaScript.
+
+**Live Demo:** [View Portfolio](https://old-portfolio-website.onrender.com/)
 
 ## Table of Contents
 
-- [Introduction](#introduction)
+- [Overview](#overview)
 - [Features](#features)
+- [Projects Showcased](#projects-showcased)
 - [Technologies Used](#technologies-used)
-- [Installation](#installation)
-- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Deployment](#deployment)
 - [Contact](#contact)
-- [License](#license)
 
-## Introduction
+## Overview
 
-This portfolio website is a comprehensive showcase of my projects, skills, and contact information. It is designed to provide a user-friendly interface to explore my work and get in touch with me.
+This portfolio website provides an overview of my background, technical skills, and web development projects. It features a simple and responsive interface that allows visitors to explore my work and find ways to connect with me.
+
+The website is developed using core frontend technologies without a frontend framework or build tool.
 
 ## Features
 
-- **Home Section**: An introduction about me, including social media links and a brief overview of my background.
-- **Portfolio Section**: A showcase of my projects with descriptions and technologies used.
-  - **To-Do List App**: A task management application.
-  - **Weather App**: A real-time weather information application.
-  - **Form Validation**: A form validation application with real-time feedback.
-  - **QR Code Generator**: An application to create customizable QR codes.
-  - **Captcha Verification**: A security feature to prevent automated bots.
-  - **Simple Calculator**: A basic arithmetic calculator.
-- **Skills Section**: A list of my technical skills.
-- **Contact Section**: A form to get in touch with me.
-- **Footer**: Links to my social media profiles and GitHub repository.
+- **Home Section:** Introduction and overview of my background.
+- **Portfolio Section:** Displays my web development projects with descriptions and technologies used.
+- **Skills Section:** Showcases my technical skills in frontend development.
+- **Contact Section:** Provides a contact form interface and links to my professional profiles.
+- **Responsive Design:** Designed to provide a consistent browsing experience across different screen sizes.
+- **Social Links:** Quick access to my GitHub, LinkedIn, and other social profiles.
+
+## Projects Showcased
+
+The portfolio features the following projects:
+
+### 1. To-Do List App
+A task management application that allows users to add, edit, delete, and manage tasks, helping them organize their daily activities.
+
+**Technologies:** HTML, CSS, JavaScript, React.js
+
+### 2. Weather App
+A weather application that provides current weather information based on user locations or manually entered locations.
+
+**Technologies:** HTML, CSS, JavaScript, Weather API
+
+### 3. Form Validation
+A form validation application that checks user input and provides real-time feedback to improve input accuracy.
+
+**Technologies:** HTML, CSS, JavaScript, Bootstrap, React.js
+
+### 4. QR Code Generator
+An application that generates QR codes from user-provided information, such as URLs and other text.
+
+**Technologies:** HTML, CSS, JavaScript, QR Code API
+
+### 5. Captcha Verification
+A frontend application demonstrating CAPTCHA-based verification to help distinguish human interactions from automated submissions.
+
+**Technologies:** HTML, CSS, JavaScript
+
+### 6. Simple Calculator
+A basic calculator application supporting addition, subtraction, multiplication, and division.
+
+**Technologies:** HTML, CSS, JavaScript
+
+*Note: These projects are showcased in the portfolio. Their individual source code is not included in this repository.*
 
 ## Technologies Used
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Bootstrap (for styling)
-- Various APIs (Weather API, QR Code API)
+The portfolio website is built using:
 
-## Installation
+- **HTML5** – Website structure and content.
+- **CSS3** – Styling, layout, and responsive design.
+- **JavaScript** – Interactive functionality and dynamic behavior.
 
-To run this project locally, follow these steps:
+## Project Structure
 
-1. **Clone the repository:**
+```text
+Old-Portfolio-website/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── profile3.jpeg
+├── skills.png
+├── to-do-list-apps.png
+├── weather.jpg
+├── registration.png
+├── code1.png
+├── captcha verification.jpg
+├── calculaor app.jpg
+│
+└── README.md
+```
 
-    ```bash
-    git clone https://github.com/Jasvanth-Hub/portfolio-website.git
-    cd portfolio-website
-    ```
+## Getting Started
 
-2. **Install dependencies:**
+Follow these steps to run the portfolio locally.
 
-    ```bash
-    npm install
-    ```
+### 1. Clone the Repository
 
-3. **Start the development server:**
+```bash
+git clone https://github.com/Jasvanth-Hub/Old-Portfolio-website.git
+```
 
-    ```bash
-    npm start
-    ```
+### 2. Navigate to the Project Directory
 
-4. Open your browser and navigate to `http://localhost:3000` to view the website.
+```bash
+cd Old-Portfolio-website
+```
 
-## Usage
+### 3. Run the Website
 
-- Navigate through the sections using the navigation bar.
-- Explore the portfolio to see detailed descriptions of my projects.
-- Use the contact form to get in touch with me.
+Open `index.html` directly in your preferred web browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code to run the website through a local development server.
+
+No package installation, build process, or framework setup is required.
+
+## Deployment
+
+The website is deployed on Render.
+
+**Live Website:** https://old-portfolio-website.onrender.com/
 
 ## Contact
 
-Feel free to reach out to me through the following platforms:
+Feel free to connect with me through the following platforms:
 
-- **Email**: [bhukyajasvanth@gmail.com](mailto:bhukyajasvanth@gmail.com)
-- **LinkedIn**: [Jasvanth Bhukya](https://www.linkedin.com/in/jasvanth-bhukya-8a1b16256)
-- **GitHub**: [Jasvanth-Hub](https://www.github.com/Jasvanth-Hub)
-- **Instagram**: [jasvanth.typing](https://www.instagram.com/jasvanth.typing)
-
+- **Email:** [bhukyajasvanth@gmail.com](mailto:bhukyajasvanth@gmail.com)
+- **LinkedIn:** [Jasvanth Bhukya](https://www.linkedin.com/in/jasvanth-bhukya-8a1b16256)
+- **GitHub:** [Jasvanth-Hub](https://github.com/Jasvanth-Hub)
 
 ---
 
-Created by [Jasvanth Bhukya](#) | &copy; All Rights Reserved.
+Created by **Jasvanth Bhukya**.
